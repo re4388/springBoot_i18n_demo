@@ -18,6 +18,13 @@ public class DemoController {
         this.messageSource = messageSource;
     }
 
+
+    @GetMapping("/hello")
+    public String hello() {
+        throw new CustomException("hello123", "mock");
+    }
+
+
     @GetMapping("/welcome")
     public String welcome() {
         Locale locale = LocaleContextHolder.getLocale();

@@ -21,6 +21,7 @@ class I18nDemoApplicationTests {
 	@Autowired
 	private MockMvc mockMvc;
 
+
 	@Test
 	void testWelcomeDefault() throws Exception {
 		mockMvc.perform(get("/welcome"))
@@ -49,5 +50,19 @@ class I18nDemoApplicationTests {
 						.header("Accept-Language", "zh-TW"))
 				.andExpect(status().isBadRequest())
 				.andExpect(jsonPath("$.error").value("找不到 ID 為 999 的使用者。"));
+	}
+
+	@Test
+	void helloZhTW() throws Exception {
+		mockMvc.perform(get("/hello")
+						.header("Accept-Language", "en"))
+				.andExpect(jsonPath("$.error").value("this is hello"));
+	}
+
+	@Test
+	void helloEn() throws Exception {
+		mockMvc.perform(get("/hello")
+						.header("Accept-Language", "zh-TW"))
+				.andExpect(jsonPath("$.error").value("這是嗨"));
 	}
 }

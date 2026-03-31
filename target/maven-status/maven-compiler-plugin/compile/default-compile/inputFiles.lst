@@ -3,3 +3,4 @@
 /Users/re4388/project/personal/lang/java/i18nDemo/src/main/java/com/example/i18ndemo/exception/GlobalExceptionHandler.java
 /Users/re4388/project/personal/lang/java/i18nDemo/src/main/java/com/example/i18ndemo/exception/CustomException.java
 /Users/re4388/project/personal/lang/java/i18nDemo/src/main/java/com/example/i18ndemo/I18nDemoApplication.java
+/Users/re4388/project/personal/lang/java/i18nDemo/src/main/java/com/example/i18ndemo/config/YamlReloadableResourceBundleMessageSource.java

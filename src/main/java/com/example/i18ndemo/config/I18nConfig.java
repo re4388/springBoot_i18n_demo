@@ -15,21 +15,11 @@ public class I18nConfig {
 
     @Bean
     public MessageSource messageSource() {
-        StaticMessageSource messageSource = new StaticMessageSource();
-        addYamlProperties(messageSource, "messages.yml", Locale.ENGLISH);
-        addYamlProperties(messageSource, "messages.yml", Locale.US);
-        addYamlProperties(messageSource, "messages_zh_TW.yml", Locale.TRADITIONAL_CHINESE);
+        YamlReloadableResourceBundleMessageSource messageSource = new YamlReloadableResourceBundleMessageSource();
+        messageSource.setBasename("classpath:messages");
+        messageSource.setDefaultEncoding("UTF-8");
+        messageSource.setCacheSeconds(5);
+        messageSource.setFallbackToSystemLocale(false);
         return messageSource;
-    }
-
-    private void addYamlProperties(StaticMessageSource messageSource, String filename, Locale locale) {
-        YamlPropertiesFactoryBean factory = new YamlPropertiesFactoryBean();
-        factory.setResources(new ClassPathResource(filename));
-        Properties properties = factory.getObject();
-        if (properties != null) {
-            properties.forEach((key, value) ->
-                messageSource.addMessage(key.toString(), locale, value.toString())
-            );
-        }
     }
 }

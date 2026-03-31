@@ -12,12 +12,8 @@ import java.util.Locale;
 @RestController
 public class DemoController {
 
-    private final MessageSource messageSource;
-
-    public DemoController(MessageSource messageSource) {
-        this.messageSource = messageSource;
+    public DemoController() {
     }
-
 
     @GetMapping("/hello")
     public String hello() {
@@ -25,21 +21,4 @@ public class DemoController {
     }
 
 
-    @GetMapping("/welcome")
-    public String welcome() {
-        Locale locale = LocaleContextHolder.getLocale();
-        return messageSource.getMessage("welcome.message", null, locale);
-    }
-
-    @GetMapping("/test-error")
-    public String triggerError(@RequestParam(required = false) String id) {
-        if (id == null || id.isEmpty()) {
-            throw new CustomException("error.user.notfound", "unknown");
-        }
-        // 模擬找不到特定 ID 的錯誤
-        if ("999".equals(id)) {
-          throw new CustomException("error.user.notfound", id);
-        }
-        return "Success for ID: " + id;
-    }
 }

@@ -1,8 +1,4 @@
-com/example/i18ndemo/config/I18nConfig$YamlResourceBundleControl.class
-com/example/i18ndemo/controller/DemoController.class
-com/example/i18ndemo/config/I18nConfig$YamlResourceBundleMessageSource.class
 com/example/i18ndemo/exception/CustomException.class
-com/example/i18ndemo/config/I18nConfig.class
 com/example/i18ndemo/I18nDemoApplication.class
 com/example/i18ndemo/exception/GlobalExceptionHandler.class
-com/example/i18ndemo/config/I18nConfig$MapResourceBundle.class
+com/example/i18ndemo/controller/DemoController.class

@@ -1,7 +1,0 @@
-welcome:
-  message: "歡迎來到我們的應用程式！"
-error:
-  user:
-    notfound: "找不到 ID 為 {0} 的使用者。"
-  internal: "發生內部伺服器錯誤。"
-hello123: "這是嗨"

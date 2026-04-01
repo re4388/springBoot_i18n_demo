@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.i18ndemo.I18nDemoApplicationTests" time="5.362" tests="4" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.i18ndemo.I18nDemoApplicationTests" time="1.343" tests="3" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -13,7 +13,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="TW"/>
     <property name="sun.boot.library.path" value="/Users/re4388/.sdkman/candidates/java/21.0.9-amzn/lib"/>
-    <property name="sun.java.command" value="/Users/re4388/project/personal/lang/java/i18nDemo/target/surefire/surefirebooter-20260325200458731_3.jar /Users/re4388/project/personal/lang/java/i18nDemo/target/surefire 2026-03-25T20-04-58_613-jvmRun1 surefire-20260325200458731_1tmp surefire_0-20260325200458731_2tmp"/>
+    <property name="sun.java.command" value="/Users/re4388/project/personal/lang/java/i18nDemo/target/surefire/surefirebooter-20260401195924385_3.jar /Users/re4388/project/personal/lang/java/i18nDemo/target/surefire 2026-04-01T19-59-24_338-jvmRun1 surefire-20260401195924385_1tmp surefire_0-20260401195924385_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/Users/re4388/project/personal/lang/java/i18nDemo/target/test-classes:/Users/re4388/project/personal/lang/java/i18nDemo/target/classes:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.2.4/spring-boot-starter-web-3.2.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-starter/3.2.4/spring-boot-starter-3.2.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot/3.2.4/spring-boot-3.2.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.2.4/spring-boot-autoconfigure-3.2.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.2.4/spring-boot-starter-logging-3.2.4.jar:/Users/re4388/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/re4388/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:/Users/re4388/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.21.1/log4j-to-slf4j-2.21.1.jar:/Users/re4388/.m2/repository/org/apache/logging/log4j/log4j-api/2.21.1/log4j-api-2.21.1.jar:/Users/re4388/.m2/repository/org/slf4j/jul-to-slf4j/2.0.12/jul-to-slf4j-2.0.12.jar:/Users/re4388/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/re4388/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.2.4/spring-boot-starter-json-3.2.4.jar:/Users/re4388/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.4/jackson-databind-2.15.4.jar:/Users/re4388/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.4/jackson-annotations-2.15.4.jar:/Users/re4388/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.4/jackson-core-2.15.4.jar:/Users/re4388/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.15.4/jackson-datatype-jdk8-2.15.4.jar:/Users/re4388/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.4/jackson-datatype-jsr310-2.15.4.jar:/Users/re4388/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.15.4/jackson-module-parameter-names-2.15.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.2.4/spring-boot-starter-tomcat-3.2.4.jar:/Users/re4388/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.19/tomcat-embed-core-10.1.19.jar:/Users/re4388/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.19/tomcat-embed-el-10.1.19.jar:/Users/re4388/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.19/tomcat-embed-websocket-10.1.19.jar:/Users/re4388/.m2/repository/org/springframework/spring-web/6.1.5/spring-web-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/spring-beans/6.1.5/spring-beans-6.1.5.jar:/Users/re4388/.m2/repository/io/micrometer/micrometer-observation/1.12.4/micrometer-observation-1.12.4.jar:/Users/re4388/.m2/repository/io/micrometer/micrometer-commons/1.12.4/micrometer-commons-1.12.4.jar:/Users/re4388/.m2/repository/org/springframework/spring-webmvc/6.1.5/spring-webmvc-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/spring-aop/6.1.5/spring-aop-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/spring-context/6.1.5/spring-context-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/spring-expression/6.1.5/spring-expression-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.2.4/spring-boot-starter-test-3.2.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-test/3.2.4/spring-boot-test-3.2.4.jar:/Users/re4388/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.2.4/spring-boot-test-autoconfigure-3.2.4.jar:/Users/re4388/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/re4388/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/re4388/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/re4388/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/re4388/.m2/repository/net/minidev/json-smart/2.5.0/json-smart-2.5.0.jar:/Users/re4388/.m2/repository/net/minidev/accessors-smart/2.5.0/accessors-smart-2.5.0.jar:/Users/re4388/.m2/repository/org/ow2/asm/asm/9.3/asm-9.3.jar:/Users/re4388/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/Users/re4388/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/Users/re4388/.m2/repository/org/awaitility/awaitility/4.2.0/awaitility-4.2.0.jar:/Users/re4388/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/re4388/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/re4388/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/re4388/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/re4388/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/re4388/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/re4388/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/re4388/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/re4388/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/re4388/.m2/repository/org/mockito/mockito-core/5.7.0/mockito-core-5.7.0.jar:/Users/re4388/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar:/Users/re4388/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/re4388/.m2/repository/org/mockito/mockito-junit-jupiter/5.7.0/mockito-junit-jupiter-5.7.0.jar:/Users/re4388/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/re4388/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/re4388/.m2/repository/org/springframework/spring-core/6.1.5/spring-core-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/spring-jcl/6.1.5/spring-jcl-6.1.5.jar:/Users/re4388/.m2/repository/org/springframework/spring-test/6.1.5/spring-test-6.1.5.jar:/Users/re4388/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="FILE_LOG_CHARSET" value="UTF-8"/>
     <property name="java.awt.headless" value="true"/>
     <property name="apple.awt.application.name" value="ForkedBooter"/>
-    <property name="surefire.real.class.path" value="/Users/re4388/project/personal/lang/java/i18nDemo/target/surefire/surefirebooter-20260325200458731_3.jar"/>
+    <property name="surefire.real.class.path" value="/Users/re4388/project/personal/lang/java/i18nDemo/target/surefire/surefirebooter-20260401195924385_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.9+10-LTS"/>
     <property name="user.name" value="re4388"/>
@@ -49,7 +49,7 @@
     <property name="user.dir" value="/Users/re4388/project/personal/lang/java/i18nDemo"/>
     <property name="os.arch" value="aarch64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="PID" value="5138"/>
+    <property name="PID" value="85649"/>
     <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
     <property name="native.encoding" value="UTF-8"/>
     <property name="java.library.path" value="/Users/re4388/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
@@ -60,9 +60,9 @@
     <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testErrorDefault" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="1.254">
-    <system-out><![CDATA[20:04:59.930 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.i18ndemo.I18nDemoApplicationTests]: I18nDemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-20:05:00.282 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.i18ndemo.I18nDemoApplication for test class com.example.i18ndemo.I18nDemoApplicationTests
+  <testcase name="helloEn" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="0.486">
+    <system-out><![CDATA[19:59:24.774 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.i18ndemo.I18nDemoApplicationTests]: I18nDemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:59:24.819 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.i18ndemo.I18nDemoApplication for test class com.example.i18ndemo.I18nDemoApplicationTests
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -72,12 +72,12 @@
  =========|_|==============|___/=/_/_/_/
  :: Spring Boot ::                (v3.2.4)
 
-2026-03-25T20:05:01.259+08:00  INFO 5138 --- [           main] c.e.i18ndemo.I18nDemoApplicationTests    : Starting I18nDemoApplicationTests using Java 21.0.9 with PID 5138 (started by re4388 in /Users/re4388/project/personal/lang/java/i18nDemo)
-2026-03-25T20:05:01.262+08:00  INFO 5138 --- [           main] c.e.i18ndemo.I18nDemoApplicationTests    : No active profile set, falling back to 1 default profile: "default"
-2026-03-25T20:05:03.708+08:00  INFO 5138 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-03-25T20:05:03.709+08:00  INFO 5138 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-03-25T20:05:03.712+08:00  INFO 5138 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
-2026-03-25T20:05:03.741+08:00  INFO 5138 --- [           main] c.e.i18ndemo.I18nDemoApplicationTests    : Started I18nDemoApplicationTests in 3.111 seconds (process running for 4.845)
+2026-04-01T19:59:25.031+08:00  INFO 85649 --- [           main] c.e.i18ndemo.I18nDemoApplicationTests    : Starting I18nDemoApplicationTests using Java 21.0.9 with PID 85649 (started by re4388 in /Users/re4388/project/personal/lang/java/i18nDemo)
+2026-04-01T19:59:25.032+08:00  INFO 85649 --- [           main] c.e.i18ndemo.I18nDemoApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-04-01T19:59:25.529+08:00  INFO 85649 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-04-01T19:59:25.529+08:00  INFO 85649 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-04-01T19:59:25.530+08:00  INFO 85649 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-04-01T19:59:25.538+08:00  INFO 85649 --- [           main] c.e.i18ndemo.I18nDemoApplicationTests    : Started I18nDemoApplicationTests in 0.664 seconds (process running for 1.087)
 ]]></system-out>
     <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/re4388/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar)
 WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
@@ -85,7 +85,6 @@ WARNING: If a serviceability tool is not in use, please run with -Djdk.instrumen
 WARNING: Dynamic loading of agents will be disallowed by default in a future release
 ]]></system-err>
   </testcase>
-  <testcase name="testWelcomeZhTW" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="0.019"/>
-  <testcase name="testErrorZhTW" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="0.006"/>
-  <testcase name="testWelcomeDefault" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="0.005"/>
+  <testcase name="helloDefault" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="0.002"/>
+  <testcase name="helloZhTW" classname="com.example.i18ndemo.I18nDemoApplicationTests" time="0.002"/>
 </testsuite>

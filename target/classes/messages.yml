@@ -1,7 +1,0 @@
-welcome:
-  message: "Welcome to our application!"
-error:
-  user:
-    notfound: "User with ID {0} not found."
-  internal: "An internal server error occurred."
-hello123: "this is hello"
